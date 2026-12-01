@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Evita que R8 elimine en modo Release los recursos que solo se referencian
+     por nombre desde Dart (ícono de la notificación y del lanzador). -->
+<resources xmlns:tools="http://schemas.android.com/tools"
+    tools:keep="@drawable/ic_notificacion,@mipmap/ic_launcher" />

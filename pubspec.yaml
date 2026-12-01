@@ -1,0 +1,38 @@
+name: ecotrack_rutasegura
+description: "EcoTrack & RutaSegura Mobile: logística ecológica Offline-First con arquitectura limpia."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  # Desde Flutter 3.47 los widgets Material viven en este paquete oficial.
+  material_ui: ^1.1.0
+  cupertino_icons: ^1.0.8
+
+  # Módulo 3: persistencia local (SQLite) y API REST
+  sqflite: ^2.4.2
+  path: ^1.9.0
+  http: ^1.5.0
+  connectivity_plus: ^7.0.0
+
+  # Módulo 4: sensores, multimedia, notificaciones y segundo plano
+  sensors_plus: ^7.0.0
+  audioplayers: ^6.8.1
+  flutter_local_notifications: ^22.3.3
+  workmanager: ^0.10.10
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/audio/

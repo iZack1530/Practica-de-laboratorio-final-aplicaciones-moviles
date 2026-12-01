@@ -1,0 +1,8 @@
+# Copia este archivo como "key.properties" (en esta misma carpeta android/)
+# y reemplaza los valores. key.properties y el .jks están excluidos de Git.
+#
+# storeFile es relativo a android/app/
+storePassword=CAMBIA_ESTA_CLAVE
+keyPassword=CAMBIA_ESTA_CLAVE
+keyAlias=ecotrack
+storeFile=ecotrack-release.jks

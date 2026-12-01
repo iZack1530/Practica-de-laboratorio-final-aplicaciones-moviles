@@ -1,0 +1,57 @@
+# ============================================================
+#  EcoTrack & RutaSegura Mobile - .gitignore estricto
+# ============================================================
+
+# ---------- Binarios y artefactos de compilación ----------
+/build/
+**/build/
+.dart_tool/
+.gradle/
+**/.gradle/
+/coverage/
+*.apk
+*.aab
+*.ipa
+app.*.symbols
+app.*.map.json
+/android/app/debug
+/android/app/profile
+/android/app/release
+
+# ---------- Llaves de firma (NUNCA se suben) ----------
+*.jks
+*.keystore
+key.properties
+**/key.properties
+
+# ---------- Flutter / Dart / Pub ----------
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+**/doc/api/
+.widget_preview/
+migrate_working_dir/
+
+# ---------- Android generados localmente ----------
+/android/local.properties
+/android/gradlew
+/android/gradlew.bat
+/android/gradle/wrapper/gradle-wrapper.jar
+/android/captures/
+/android/.cxx/
+**/.kotlin/
+GeneratedPluginRegistrant.java
+
+# ---------- IDEs y sistema operativo ----------
+*.iml
+*.ipr
+*.iws
+.idea/
+.history
+.DS_Store
+Thumbs.db
+*.class
+*.log
+*.pyc
+*.swp
